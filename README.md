@@ -2,7 +2,7 @@
 
 My in-class tasks and projects in the course of Javascript
 
-🌐 **Project link　(by HW1)** https://cynthia950818.github.io/classproject.javascript.io/
+🌐 **Project link** https://cynthia950818.github.io/classproject.javascript.io/
 
 | HW | content | link |
 |---|---|---|
