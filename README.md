@@ -2,9 +2,9 @@
 
 My in-class tasks and projects in the course of Javascript
 
-🌐 **作業首頁：** https://cynthia950818.github.io/classproject.javascript.github.io/
+🌐 **Project link　(by HW1)** https://cynthia950818.github.io/classproject.javascript.github.io/
 
-| 作業 | 內容 | 網頁連結 |
+| HW | content | link |
 |---|---|---|
 | HW1 | My Profile 個人網頁 | [開啟](https://cynthia950818.github.io/classproject.javascript.github.io/hw1-113705004/My%20Page.html) |
 | HW2 | Magic Game 猜數字魔術 | [開啟](https://cynthia950818.github.io/classproject.javascript.github.io/hw2-113705004/hw2-113705004.html) |
