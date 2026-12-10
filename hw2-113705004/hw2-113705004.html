@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>Magic Game</title>
+    <link rel="icon" type="image/x-icon" href="poker.svg"/>
+    <link rel="stylesheet" href="HW2.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Magic Game</h1>
+        <p class="instruction">心中默想一個 1 到 63 間的數，不要讓我知道！
+            <br>但是告訴我它在哪些卡片中？</p>
+        
+        <div id="cards-container" class="cards-grid">
+            </div>
+
+        <div class="action-area">
+            <button onclick="calculateAnswer()">顯示答案</button>
+            <div id="result" class="result-display"></div>
+            <button class="reset-btn" onclick="resetGame()">重新開始</button>
+        </div>
+    </div>
+
+    <script src="HW2.js"></script>
+</body>
+</html>
